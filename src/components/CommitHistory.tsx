@@ -44,7 +44,7 @@ export function CommitHistory({ entries, onSelectDiff, onClear }: CommitHistoryP
             <p className="font-medium text-muted-foreground">Recent commits</p>
             <Button
               type="button"
-              size="xs"
+              size="sm"
               variant="ghost"
               className="h-7 px-2 text-[11px] text-muted-foreground hover:text-red-300"
               onClick={onClear}
