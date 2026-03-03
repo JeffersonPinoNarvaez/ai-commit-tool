@@ -2,7 +2,7 @@
 
 AI Commit is a full-stack Next.js tool that analyzes your git diffs and generates **Conventional Commit** messages using Groq’s `llama-3.3-70b-versatile` model. Paste a diff, pick a style (Conventional, Descriptive, Fun) and get a clean, copy‑ready commit in seconds.
 
-> **Live demo:** _Add your deployed URL here, e.g._ `https://ai-commit.your-domain.com`
+> **Live demo:** `https://ai-commit-tool.vercel.app/`
 
 
 ---
